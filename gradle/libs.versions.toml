@@ -19,4 +19,4 @@ markdown-gen = { module = "net.steppschuh.markdowngenerator:markdowngenerator", 
 mockito-core = { module = "org.mockito:mockito-core", version.ref = "mockito" }
 
 [plugins]
-edc-build = { id = "org.eclipse.edc.edc-build", version = "1.5.5" }
+edc-build = { id = "org.eclipse.edc.edc-build", version = "1.5.6" }
